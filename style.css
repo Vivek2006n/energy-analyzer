@@ -1,0 +1,14 @@
+body {
+    background: #111;
+    color: white;
+    font-family: monospace;
+}
+
+textarea {
+    width: 90%;
+    height: 150px;
+}
+
+.code-line {
+    padding: 5px;
+}

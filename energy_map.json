@@ -1,0 +1,11 @@
+{
+    "scores": {
+        "line_1": 20,
+        "line_2": 40,
+        "line_3": 80,
+        "line_5": 20
+    },
+    "warnings": [
+        "Line 3: Move 'print' outside loop"
+    ]
+}
